@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 326" width="900" height="326" role="img">
+  <style>
+    text { font-family: Inter, 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .m { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes pulse { 0%, 100% { opacity: .45 } 50% { opacity: 1 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#d49a00"/>
+      <stop offset="1" stop-color="#e25d00"/>
+    </linearGradient>
+    <filter id="b" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="45"/>
+    </filter>
+  </defs>
+
+  <!-- Card 1: Hackathon 2nd Place -->
+  <g transform="translate(0,0)">
+    <clipPath id="h00"><rect width="442" height="155" rx="20"/></clipPath>
+    <rect width="442" height="155" rx="20" fill="#fffaf0"/>
+    <g clip-path="url(#h00)"><circle cx="410" cy="20" r="85" fill="#ffc933" opacity=".18" filter="url(#b)"/></g>
+    <rect x=".75" y=".75" width="440.5" height="153.5" rx="19.5" fill="none" stroke="#eadfb8" stroke-width="1.5"/>
+    <rect x="24" y="24" width="112" height="24" rx="12" fill="#d49a00" fill-opacity=".16" stroke="#d49a00"/>
+    <text x="80" y="40" font-size="11" font-weight="700" text-anchor="middle" fill="#b98600" class="m">2ND PLACE</text>
+    <text x="148" y="40" font-size="12" fill="#a39253" class="m">KEC CSD · 2025</text>
+    <text x="24" y="78" font-size="20" font-weight="750" fill="#1c1600">KEC Study Hub</text>
+    <text x="24" y="102" font-size="13.5" fill="#6b5a1e">Coding Club Hackathon runner-up — adopted</text>
+    <text x="24" y="122" font-size="13.5" fill="#6b5a1e">college-wide across departments</text>
+  </g>
+
+  <!-- Card 2: App Dev Winner -->
+  <g transform="translate(458,0)">
+    <clipPath id="h4580"><rect width="442" height="155" rx="20"/></clipPath>
+    <rect width="442" height="155" rx="20" fill="#fffaf0"/>
+    <g clip-path="url(#h4580)"><circle cx="410" cy="135" r="85" fill="#ffc933" opacity=".18" filter="url(#b)"/></g>
+    <rect x=".75" y=".75" width="440.5" height="153.5" rx="19.5" fill="none" stroke="#eadfb8" stroke-width="1.5"/>
+    <rect x="24" y="24" width="96" height="24" rx="12" fill="url(#g)"/>
+    <text x="72" y="40" font-size="11" font-weight="800" text-anchor="middle" fill="#ffffff" class="m">WINNER</text>
+    <text x="132" y="40" font-size="12" fill="#a39253" class="m">MADC Club @ KEC · 2023</text>
+    <text x="24" y="78" font-size="20" font-weight="750" fill="#1c1600">App Development Contest</text>
+    <text x="24" y="102" font-size="13.5" fill="#6b5a1e">1st place among college teams for mobile</text>
+    <text x="24" y="122" font-size="13.5" fill="#6b5a1e">product design &amp; engineering</text>
+  </g>
+
+  <!-- Card 3: Published Research -->
+  <g transform="translate(0,171)">
+    <clipPath id="h0171"><rect width="442" height="155" rx="20"/></clipPath>
+    <rect width="442" height="155" rx="20" fill="#fffaf0"/>
+    <g clip-path="url(#h0171)"><circle cx="30" cy="140" r="85" fill="#ffc933" opacity=".18" filter="url(#b)"/></g>
+    <rect x=".75" y=".75" width="440.5" height="153.5" rx="19.5" fill="none" stroke="#eadfb8" stroke-width="1.5"/>
+    <rect x="24" y="24" width="106" height="24" rx="12" fill="#000000" fill-opacity=".04" stroke="#eadfb8"/>
+    <text x="77" y="40" font-size="11" font-weight="600" text-anchor="middle" fill="#b98600" class="m">PUBLISHED</text>
+    <text x="142" y="40" font-size="12" fill="#a39253" class="m">2 papers</text>
+    <text x="24" y="78" font-size="18" font-weight="750" fill="#1c1600">Research &amp; Papers</text>
+    <circle cx="30" cy="101" r="3" fill="#b98600" style="animation:pulse 2.2s infinite"/>
+    <text x="42" y="105" font-size="13.5" fill="#6b5a1e">Coconut Leaf Disease Prediction</text>
+    <circle cx="30" cy="124" r="3" fill="#b98600" style="animation:pulse 2.2s infinite .6s"/>
+    <text x="42" y="128" font-size="13.5" fill="#6b5a1e">Optimizing Serverless Computing</text>
+  </g>
+
+  <!-- Card 4: Certifications -->
+  <g transform="translate(458,171)">
+    <clipPath id="h458171"><rect width="442" height="155" rx="20"/></clipPath>
+    <rect width="442" height="155" rx="20" fill="#fffaf0"/>
+    <g clip-path="url(#h458171)"><circle cx="420" cy="25" r="85" fill="#ffc933" opacity=".18" filter="url(#b)"/></g>
+    <rect x=".75" y=".75" width="440.5" height="153.5" rx="19.5" fill="none" stroke="#eadfb8" stroke-width="1.5"/>
+    <rect x="24" y="24" width="106" height="24" rx="12" fill="#000000" fill-opacity=".04" stroke="#eadfb8"/>
+    <text x="77" y="40" font-size="11" font-weight="600" text-anchor="middle" fill="#b98600" class="m">CERTIFIED</text>
+    <text x="142" y="40" font-size="12" fill="#a39253" class="m">4 credentials</text>
+    <rect x="24" y="66" width="176" height="28" rx="14" fill="#d49a00" fill-opacity=".14" stroke="#d49a00" stroke-opacity=".65"/>
+    <text x="112" y="84" font-size="12" font-weight="600" text-anchor="middle" fill="#1c1600">GitHub Foundations</text>
+    <rect x="210" y="66" width="208" height="28" rx="14" fill="#000000" fill-opacity=".04" stroke="#eadfb8"/>
+    <text x="314" y="84" font-size="12" font-weight="600" text-anchor="middle" fill="#6b5a1e">Oracle Cloud Infrastructure</text>
+    <rect x="24" y="104" width="218" height="28" rx="14" fill="#000000" fill-opacity=".04" stroke="#eadfb8"/>
+    <text x="133" y="122" font-size="12" font-weight="600" text-anchor="middle" fill="#6b5a1e">MongoDB Associate Dev</text>
+    <rect x="252" y="104" width="166" height="28" rx="14" fill="#d49a00" fill-opacity=".14" stroke="#d49a00" stroke-opacity=".65"/>
+    <text x="335" y="122" font-size="12" font-weight="600" text-anchor="middle" fill="#1c1600">Postman API Expert</text>
+  </g>
+</svg>

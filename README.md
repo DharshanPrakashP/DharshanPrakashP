@@ -24,34 +24,9 @@
   <img alt="Tech stack: AWS, Terraform, Docker, Kubernetes, CircleCI, OpenTelemetry, Datadog, Python, FastAPI and more" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/stack-light.svg" width="100%">
 </picture>
 
-<table align="center" width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### Recently pushed
-<!-- recent_pushes starts -->
-
-- (filled in automatically by the workflow)
-
-<!-- recent_pushes ends -->
-
-</td>
-<td width="50%" valign="top">
-
-### Highlights
-
-- 🥈 **2nd place**, KEC CSD Coding Club Hackathon 2025. Built KEC Study Hub, adopted college-wide
-- 🏆 **Winner**, App Development Contest, MADC Club @ KEC 2023
-- 📄 **Published**: Coconut Leaf Disease Prediction · Optimizing Serverless Computing
-- 🎓 **Certified**: GitHub Foundations · Oracle Cloud Infrastructure · MongoDB Associate Developer · Postman API Expert
-
-</td>
-</tr>
-</table>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/output/github-snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/output/github-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/highlights-dark.svg">
+  <img alt="Highlights: 2nd place KEC CSD Hackathon 2025, Winner MADC App Dev Contest 2023, 2 published papers, 4 certifications" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/highlights-light.svg" width="100%">
 </picture>
 
 <a href="mailto:dharshanprakasherode@gmail.com">
