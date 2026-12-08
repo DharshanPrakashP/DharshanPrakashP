@@ -22,13 +22,6 @@
     </picture>
   </a>
   &nbsp;
-  <a href="https://dharshanprakash.netlify.app">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/badge-portfolio-dark.svg">
-      <img alt="Portfolio: dharshanprakash.netlify.app" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/badge-portfolio-light.svg" height="36">
-    </picture>
-  </a>
-  &nbsp;
   <a href="mailto:dharshanprakasherode@gmail.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/badge-email-dark.svg">
