@@ -9,9 +9,26 @@
 </picture>
 
 <p align="center">
-<a href="https://linkedin.com/in/dharshanprakashpp"><img src="https://img.shields.io/badge/LinkedIn-dharshanprakashpp-FFD700?style=flat-square&logo=linkedin&logoColor=1a1a1a&labelColor=1f1708" alt="LinkedIn"/></a>
-<a href="https://dharshanprakash.netlify.app"><img src="https://img.shields.io/badge/Portfolio-dharshanprakash.netlify.app-FFD700?style=flat-square&logo=netlify&logoColor=1a1a1a&labelColor=1f1708" alt="Portfolio"/></a>
-<a href="mailto:dharshanprakasherode@gmail.com"><img src="https://img.shields.io/badge/Email-get%20in%20touch-FFD700?style=flat-square&logo=gmail&logoColor=1a1a1a&labelColor=1f1708" alt="Email"/></a>
+  <a href="https://linkedin.com/in/dharshanprakashpp">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/badge-linkedin-dark.svg">
+      <img alt="LinkedIn: dharshanprakashpp" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/badge-linkedin-light.svg" height="36">
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://dharshanprakash.netlify.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/badge-portfolio-dark.svg">
+      <img alt="Portfolio: dharshanprakash.netlify.app" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/badge-portfolio-light.svg" height="36">
+    </picture>
+  </a>
+  &nbsp;
+  <a href="mailto:dharshanprakasherode@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/badge-email-dark.svg">
+      <img alt="Email: get in touch" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/badge-email-light.svg" height="36">
+    </picture>
+  </a>
 </p>
 
 <picture>

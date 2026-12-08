@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 246 36" width="246" height="36" role="img">
+  <style>text{font-family:Inter,'SF Pro Display','Segoe UI',system-ui,-apple-system,sans-serif}.m{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace}</style>
+  <rect x=".75" y=".75" width="244.5" height="34.5" rx="17.25" fill="#fffaf0" stroke="#eadfb8" stroke-width="1.5"/>
+  <rect x="4" y="4" width="84" height="28" rx="14" fill="#d49a00" fill-opacity=".14" stroke="#d49a00" stroke-opacity=".5"/>
+  <path d="M18 13.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zm-1.2 4.5h2.4v7h-2.4v-7zm4 0h2.3v1h.03c.32-.6 1.1-1.24 2.27-1.24 2.43 0 2.88 1.6 2.88 3.68V25h-2.4v-3.15c0-.75-.02-1.72-1.05-1.72-1.05 0-1.21.82-1.21 1.66V25h-2.4v-7z" fill="#b98600"/>
+  <text x="58" y="22" font-size="12" font-weight="700" text-anchor="middle" fill="#b98600">LinkedIn</text>
+  <text x="166" y="22" font-size="12" font-weight="600" text-anchor="middle" fill="#1c1600" class="m">dharshanprakashpp</text>
+</svg>

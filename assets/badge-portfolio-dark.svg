@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 36" width="296" height="36" role="img">
+  <style>text{font-family:Inter,'SF Pro Display','Segoe UI',system-ui,-apple-system,sans-serif}.m{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace}</style>
+  <rect x=".75" y=".75" width="294.5" height="34.5" rx="17.25" fill="#15110a" stroke="#2e2410" stroke-width="1.5"/>
+  <rect x="4" y="4" width="88" height="28" rx="14" fill="#ffe36a" fill-opacity=".14" stroke="#ffe36a" stroke-opacity=".5"/>
+  <circle cx="20" cy="18" r="5.5" fill="none" stroke="#ffd84d" stroke-width="1.4"/>
+  <ellipse cx="20" cy="18" rx="2.4" ry="5.5" fill="none" stroke="#ffd84d" stroke-width="1.2"/>
+  <line x1="14.5" y1="18" x2="25.5" y2="18" stroke="#ffd84d" stroke-width="1.2"/>
+  <text x="60" y="22" font-size="12" font-weight="700" text-anchor="middle" fill="#ffd84d">Portfolio</text>
+  <text x="192" y="22" font-size="12" font-weight="600" text-anchor="middle" fill="#fff4d6" class="m">dharshanprakash.netlify.app</text>
+</svg>
