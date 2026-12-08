@@ -1,12 +1,18 @@
-<!--
-  Cards in ./assets are generated. Edit CONFIG in scripts/generate_assets.py, run it, commit the SVGs.
-  The recent_pushes block is refreshed by scripts/update_readme.py; do not hand-edit it.
--->
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/hero-dark.svg">
   <img alt="Dharshan Prakash, DevOps engineer building cloud infrastructure on AWS" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/hero-light.svg" width="100%">
 </picture>
+
+<a href="mailto:dharshanprakasherode@gmail.com?subject=Role%20for%20Dharshan%20Prakash">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/open-to-work-dark.svg">
+  <img alt="Open to work: DevOps, SRE and Platform Engineering roles. AWS, Terraform, Kubernetes, CI/CD." src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/open-to-work-light.svg" width="100%">
+</picture>
+</a>
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FFD84D&center=true&vCenter=true&width=780&lines=Open+to+DevOps+%2F+SRE+%2F+Platform+Engineering+roles;EC2+monolith+%E2%86%92+AWS+Lambda+serverless+in+production;5-environment+FastAPI+SaaS+pipelines+(dev+%E2%86%92+prod);Observability+with+Datadog+%26+OpenTelemetry;Terraform+%C2%B7+Docker+%C2%B7+Kubernetes+%C2%B7+CircleCI+%C2%B7+GitHub+Actions" alt="DevOps, SRE and Platform Engineering highlights"/>
+</div>
 
 <p align="center">
   <a href="https://linkedin.com/in/dharshanprakashpp">
@@ -31,6 +37,35 @@
   </a>
 </p>
 
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="32" alt=""/> Why hire me</h2>
+
+<table align="center" width="100%">
+<tr>
+<td width="33%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="52" alt=""/>
+<h3>I ship serverless &amp; CI/CD<br>to production</h3>
+<p align="left">Led the migration of a production SaaS from <b>EC2 to AWS Lambda</b> using Python 3.11 container images on ECR, with <b>path-based deploys</b> so only changed functions ship.</p>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="52" alt=""/>
+<h3>I automate cloud<br>infrastructure</h3>
+<p align="left">Built <b>5-environment</b> promotion pipelines (<code>dev</code> → <code>prod</code>) for multi-tenant FastAPI workloads using <b>Terraform</b>, <b>Docker</b>, <b>Kubernetes</b>, <b>Ansible</b>, <b>CircleCI</b> and <b>GitHub Actions</b>.</p>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="52" alt=""/>
+<h3>I build observable<br>systems</h3>
+<p align="left">Unified distributed <b>traces, logs, metrics and alerts</b> across microservices with <b>Datadog</b>, <b>OpenTelemetry</b>, <b>Prometheus</b> and <b>Grafana</b> — plus 2 published papers &amp; 4 cloud/dev certifications.</p>
+</td>
+</tr>
+</table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/divider-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/divider-light.svg" width="100%">
+</picture>
+
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="32" alt=""/> Production Architecture</h2>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/bento-dark.svg">
   <img alt="What I do: EC2 to Lambda migration, five environments, path-based deploys, observability with Datadog and OpenTelemetry" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/bento-light.svg" width="100%">
@@ -40,6 +75,27 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/stack-dark.svg">
   <img alt="Tech stack: AWS, Terraform, Docker, Kubernetes, CircleCI, OpenTelemetry, Datadog, Python, FastAPI and more" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/stack-light.svg" width="100%">
 </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/divider-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/divider-light.svg" width="100%">
+</picture>
+
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="32" alt=""/> Featured Infrastructure &amp; DevOps Repos</h2>
+
+| Project | Stack | What it does |
+|:--|:--|:--|
+| [**Website-deployment-in-AWS**](https://github.com/DharshanPrakashP/Website-deployment-in-AWS) | `Terraform` · `Docker` · `AWS EC2` | Automates EC2 provisioning, VPC networking, security groups and containerized web deployment |
+| [**Automated-Dockerization-Using-CI-CD-Pipeline**](https://github.com/DharshanPrakashP/Automated-Dockerization-Usiing-CI-CD-Pipeline) | `CircleCI` · `Docker` · `Docker Hub` | Builds and pushes Docker images to Docker Hub automatically on every commit |
+| [**Ansible-Learning**](https://github.com/DharshanPrakashP/Ansible-Learning) | `Ansible` · `FastAPI` · `Python` | Single-playbook FastAPI backend provisioning, virtualenv setup and service startup |
+| [**ServerStats**](https://github.com/DharshanPrakashP/ServerStats---Devops-Learning-Project01) | `Bash` · `Linux` | CLI system health report for CPU load, memory, disk, network stats and top processes |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/divider-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/divider-light.svg" width="100%">
+</picture>
+
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="32" alt=""/> Highlights &amp; Credentials</h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/highlights-dark.svg">

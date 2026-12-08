@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img">
+  <style>
+    text { font-family: Inter, 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .m { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes ping { 0% { transform: scale(1); opacity: .75 } 75%, 100% { transform: scale(2.2); opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <rect x=".75" y=".75" width="898.5" height="54.5" rx="16" fill="#fffaf0" stroke="#eadfb8" stroke-width="1.5"/>
+  <circle cx="30" cy="28" r="5" fill="#2da44e" style="transform-box:fill-box;transform-origin:center;animation:ping 2s cubic-bezier(0,0,.2,1) infinite"/>
+  <circle cx="30" cy="28" r="5" fill="#2da44e"/>
+  <text x="48" y="33" font-size="14.5" font-weight="700" fill="#1c1600">Open to work</text>
+  <text x="150" y="33" font-size="14" fill="#6b5a1e">DevOps, SRE &amp; Platform Engineering · AWS · Terraform · Kubernetes · CI/CD</text>
+  <rect x="774" y="14" width="108" height="28" rx="14" fill="#d49a00" fill-opacity=".16" stroke="#d49a00"/>
+  <text x="828" y="32" font-size="12" font-weight="700" text-anchor="middle" fill="#b98600" class="m">LET'S TALK →</text>
+</svg>
