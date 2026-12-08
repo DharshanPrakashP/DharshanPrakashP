@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img"><style>text{font-family:Inter,'SF Pro Display','Segoe UI',system-ui,-apple-system,sans-serif}.m{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace}@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}@keyframes dash{to{stroke-dashoffset:-12}}@keyframes pop{0%,8%{opacity:0;transform:scale(.6)}22%,82%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1)}}@keyframes type{0%{transform:translateX(0)}38%,92%{transform:translateX(var(--w))}100%{transform:translateX(0)}}@keyframes travel{0%{transform:translateX(0)}100%{transform:translateX(256px)}}@keyframes draw{0%{stroke-dashoffset:1}60%,100%{stroke-dashoffset:0}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0.4"><stop offset="0" stop-color="#d49a00"/><stop offset="1" stop-color="#e25d00"/></linearGradient><filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1c1600" stroke-opacity=".05"/></pattern></defs>
+<clipPath id="r"><rect width="900" height="330" rx="22"/></clipPath>
+<g clip-path="url(#r)">
+<rect width="900" height="330" fill="#ffffff"/>
+<rect width="900" height="330" fill="url(#grid)"/>
+<circle cx="800" cy="40" r="170" fill="#ffc933" opacity=".35" filter="url(#b)"/>
+<circle cx="60" cy="340" r="150" fill="#e25d00" opacity=".18" filter="url(#b)"/>
+</g>
+<rect x="1" y="1" width="898" height="328" rx="21" fill="none" stroke="#eadfb8" stroke-width="2"/>
+<rect x="36" y="34" width="250" height="30" rx="15" fill="#000000" fill-opacity=".04" stroke="#eadfb8"/>
+<circle cx="54" cy="49" r="4.5" fill="#b98600" style="animation:pulse 1.8s infinite"/>
+<text x="68" y="54" font-size="13" font-weight="600" fill="#6b5a1e">DevOps at Edsols Innovations</text>
+<text x="34" y="150" font-size="68" font-weight="800" letter-spacing="-2.5" fill="url(#g)">Dharshan Prakash</text>
+<text x="36" y="192" font-size="22" fill="#6b5a1e">Cloud infrastructure that ships fast and stays up.</text>
+<g transform="translate(36,236)">
+<clipPath id="tc"><rect x="76" y="8" width="420" height="42"/></clipPath>
+<rect width="500" height="58" rx="12" fill="#fffaf0" stroke="#eadfb8"/>
+<circle cx="22" cy="29" r="5" fill="#d4430b"/><circle cx="40" cy="29" r="5" fill="#d49a00"/><circle cx="58" cy="29" r="5" fill="#a39253"/>
+<text x="84" y="35" font-size="15" class="m" fill="#1c1600">$ terraform apply   ✓ 5 environments in sync</text>
+<g clip-path="url(#tc)"><g style="--w:420px;animation:type 7s steps(30,end) infinite">
+<rect x="82" y="8" width="420" height="42" fill="#fffaf0"/>
+</g></g>
+</g></svg>
