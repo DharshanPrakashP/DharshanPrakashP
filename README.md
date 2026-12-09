@@ -37,17 +37,41 @@
 <td width="33%" valign="top" align="center">
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="52" alt=""/>
 <h3>I ship serverless &amp; CI/CD<br>to production</h3>
-<p align="left">Led the migration of a production SaaS from <b>EC2 to AWS Lambda</b> using Python 3.11 container images on ECR, with <b>path-based deploys</b> so only changed functions ship.</p>
+<p align="left">Led the migration of a production SaaS from <b>EC2 to AWS Lambda</b> using Python 3.11 container images on ECR. <b>Path-based CircleCI + Terraform deploys</b> ship only changed functions, cutting release time from <b>~half a day to 30–40 seconds</b>.</p>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Money%20Bag.png" width="52" alt=""/>
+<h3>I cut cloud<br>costs</h3>
+<p align="left">Moved always-on EC2 workloads to <b>Lambda and S3 + CloudFront</b>, reducing AWS spend by <b>~71% ($125 → $36/day)</b>, roughly <b>$32K saved annually</b>.</p>
 </td>
 <td width="33%" valign="top" align="center">
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="52" alt=""/>
 <h3>I automate cloud<br>infrastructure</h3>
-<p align="left">Built <b>5-environment</b> promotion pipelines (<code>dev</code> → <code>prod</code>) for multi-tenant FastAPI workloads using <b>Terraform</b>, <b>Docker</b>, <b>Kubernetes</b>, <b>Ansible</b>, <b>CircleCI</b> and <b>GitHub Actions</b>.</p>
+<p align="left">Built <b>5-environment</b> promotion pipelines (<code>dev</code> → <code>prod</code>) for multi-tenant FastAPI workloads using <b>Terraform</b>, <b>Docker</b>, <b>Kubernetes</b>, <b>CircleCI</b> and <b>GitHub Actions</b>.</p>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top" align="center">
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="52" alt=""/>
 <h3>I build observable<br>systems</h3>
-<p align="left">Unified distributed <b>traces, logs, metrics and alerts</b> across microservices with <b>Datadog</b>, <b>OpenTelemetry</b>, <b>Prometheus</b> and <b>Grafana</b> — plus 2 published papers &amp; 4 cloud/dev certifications.</p>
+<p align="left">Set up <b>traces, logs and monitoring</b> across Lambda services with <b>OpenTelemetry</b> and <b>Datadog</b>. Traced a latency regression to Datadog layers, then tuned memory, bundling and connection reuse. Backed by 4 cloud/dev certifications.</p>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked.png" width="52" alt=""/>
+<h3>I secure healthcare<br>workloads</h3>
+<p align="left">Applied <b>HIPAA-aligned</b> controls on AWS: <b>IAM least-privilege</b>, <b>Secrets Manager</b>, <b>WAF</b> and <b>VPC endpoints</b>.</p>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Wrench.png" width="52" alt=""/>
+<h3>I scale &amp; fix<br>production</h3>
+<p align="left">Designed <b>EC2 Auto Scaling</b> (1–8 instances) where a <b>Golden AMI</b> cut readiness from <b>~60s to 10s</b>. Traced recurring <b>HTTP 504s</b> to stale ALB IPs cached by Nginx and fixed them with runtime DNS resolution.</p>
+</td>
+</tr>
+<tr>
+<td colspan="3" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Package.png" width="52" alt=""/>
+<h3>I run zero-drama migrations</h3>
+<p align="center">Migrated <b>4 products</b> to a new AWS account, including <b>3 production databases via AWS DMS with blue/green cutover</b>, plus Application Migration Service and cross-account S3 replication.</p>
 </td>
 </tr>
 </table>
