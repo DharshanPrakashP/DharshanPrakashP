@@ -30,6 +30,11 @@
   </a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/divider-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/divider-light.svg" width="100%">
+</picture>
+
 <h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="32" alt=""/> Why hire me</h2>
 
 <table align="center" width="100%">
