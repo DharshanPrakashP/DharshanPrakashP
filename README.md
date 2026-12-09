@@ -15,7 +15,7 @@
 </div>
 
 <p align="center">
-  <a href="https://linkedin.com/in/dharshanprakashpp">
+  <a href="https://www.linkedin.com/in/dharshanprakashp/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/badge-linkedin-dark.svg">
       <img alt="LinkedIn: dharshanprakashpp" src="https://raw.githubusercontent.com/DharshanPrakashP/DharshanPrakashP/main/assets/badge-linkedin-light.svg" height="36">
